@@ -1,4 +1,4 @@
-# Печать штрихкодов в [Naumen Service Management Platform](https://www.naumen.ru/products/smp/) и [ITSM 365](https://itsm365.ru/)
+# Печать штрихкодов в [ITSM 365](https://itsm365.ru/)
 ## Доступные штрихкоды
  * [CODE128](CODE128)
  * [EAN / UPC](EAN)
